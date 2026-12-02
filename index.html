@@ -49,16 +49,13 @@
 <ul>
   <li><b>Počasie</b>: približná poloha (zaokrúhlené súradnice) alebo zadané mesto sa posiela službe <a href="https://api.met.no">MET Norway</a> na stiahnutie predpovede. Na názov miesta sa používa systémová služba Androidu (Geocoder).</li>
   <li><b>Výsledky tímu</b> (len ak pridáte widget Môj tím): liga a tím, ktoré si vyberiete, sa posielajú verejnej službe ESPN (site.api.espn.com) na stiahnutie výsledkov a zápasov. Neposiela sa nič o vás.</li>
-  <li><b>Minima Spolu</b> (len ak si ju vytvoríte alebo prijmete pozvánku): do zdieľaného papierika sa ukladá to, čo doň sami pošlete. Teda kresby, text, fotky a videá, meno alebo prezývka, nálada, stav, odpoveď na otázku dňa, spoločné sny, postup vo výzve týždňa, dátum „spolu od“, odpočty a počet krokov, ak ich zdieľate. Údaje sú uložené na serveri <a href="https://supabase.com">Supabase</a> (EÚ). Prístup má len ten, kto pozná tajný kód papierika, teda vy a ľudia, ktorých pozvete. Kvôli ochrane pred zneužitím sa krátko ukladá IP adresa pri zakladaní papierika.</li>
-  <li><b>Nahlásenia</b>: ak nahlásite človeka alebo niečo, čo poslal, uloží sa hlásenie (kto ho poslal, koho alebo čo sa týka, dôvod a vaša nepovinná poznámka), aby sme ho mohli posúdiť.</li>
-  <li><b>Okamžité upozornenia</b>: pre Minima Spolu sa používa Firebase Cloud Messaging (Google). Na server sa uloží technický token zariadenia, aby vám mohla prísť notifikácia.</li>
   <li><b>Hlásenia o pádoch</b>: ak aplikácia spadne, odošle sa anonymná technická správa do Firebase Crashlytics (Google). Obsahuje model telefónu, verziu Androidu, verziu aplikácie a miesto chyby v kóde. Neobsahuje vaše správy, fotky ani kontakty. Vypnete to v Nastavenia → Systém a informácie.</li>
   <li><b>Fonty</b>: ak si vyberiete font z Google Fonts, stiahne sa raz cez Služby Google Play.</li>
-  <li><b>Nákupy (Together+)</b>: platby spracúva Google Play. Stav predplatného overuje služba <a href="https://www.revenuecat.com">RevenueCat</a> podľa anonymného identifikátora zariadenia, aby sa Together+ mohlo odomknúť aj ľuďom na vašom spojení. Minima nevidí údaje o vašej karte.</li>
+  <li><b>Nákupy (Minima Pro)</b>: platby spracúva Google Play. Či máte Minima Pro, overuje služba <a href="https://www.revenuecat.com">RevenueCat</a> podľa náhodného identifikátora zariadenia. Minima nevidí údaje o vašej karte.</li>
 </ul>
 
 <h2>Ako dlho a ako zmazať</h2>
-<p>Údaje v telefóne zmažete odinštalovaním aplikácie alebo vymazaním jej údajov. Obsah papierika môžete priebežne mazať priamo v aplikácii (vymazať, späť). „Odpojiť a zmazať“ v aplikácii odstráni, čo ste poslali; IP adresy z kontroly pozvánok mažeme po 7 dňoch. Ak chcete zmazať celý papierik a všetko s ním na serveri, napíšte nám a pošlite kód papierika. Vymažeme ho do 30 dní. Hlásenia o pádoch Crashlytics uchováva 90 dní. Postup krok za krokom: <a href="delete.html">Zmazanie údajov</a>.</p>
+<p>Údaje v telefóne zmažete odinštalovaním aplikácie alebo vymazaním jej údajov. Minima nemá účty a na serveri o vás nič neuchováva. Hlásenia o pádoch Crashlytics uchováva 90 dní. Súbor so zálohou nastavení vzniká len vtedy, keď ho sami exportujete, a je len u vás. Viac: <a href="delete.html">Zmazanie údajov</a>.</p>
 
 <h2>Deti</h2>
 <p>Minima nie je určená deťom do 13 rokov a vedome od nich nezbiera údaje.</p>
@@ -93,16 +90,13 @@
 <ul>
   <li><b>Počasí</b>: přibližná poloha (zaokrouhlené souřadnice) nebo zadané město se posílá službě <a href="https://api.met.no">MET Norway</a> pro stažení předpovědi. Pro název místa se používá systémová služba Androidu (Geocoder).</li>
   <li><b>Výsledky týmu</b> (jen pokud přidáte widget Můj tým): liga a tým, které si vyberete, se posílají veřejné službě ESPN (site.api.espn.com) pro stažení výsledků a zápasů. Neposílá se nic o vás.</li>
-  <li><b>Minima Spolu</b> (jen pokud ji vytvoříte nebo přijmete pozvánku): do sdíleného papírku se ukládá to, co do něj sami pošlete. Tedy kresby, text, fotky a videa, jméno nebo přezdívka, nálada, stav, odpověď na otázku dne, společné sny, postup ve výzvě týdne, datum „spolu od“, odpočty a počet kroků, pokud je sdílíte. Údaje jsou uloženy na serveru <a href="https://supabase.com">Supabase</a> (EU). Přístup má jen ten, kdo zná tajný kód papírku, tedy vy a lidé, které pozvete. Kvůli ochraně před zneužitím se krátce ukládá IP adresa při zakládání papírku.</li>
-  <li><b>Nahlášení</b>: pokud nahlásíte člověka nebo něco, co poslal, uloží se hlášení (kdo ho poslal, koho nebo čeho se týká, důvod a vaše nepovinná poznámka), abychom ho mohli posoudit.</li>
-  <li><b>Okamžitá oznámení</b>: pro Minima Spolu se používá Firebase Cloud Messaging (Google). Na server se uloží technický token zařízení, aby vám mohlo přijít oznámení.</li>
   <li><b>Hlášení o pádech</b>: pokud aplikace spadne, odešle se anonymní technická zpráva do Firebase Crashlytics (Google). Obsahuje model telefonu, verzi Androidu, verzi aplikace a místo chyby v kódu. Neobsahuje vaše zprávy, fotky ani kontakty. Vypnete to v Nastavení → Systém a informace.</li>
   <li><b>Písma</b>: pokud si vyberete písmo z Google Fonts, stáhne se jednou přes Služby Google Play.</li>
-  <li><b>Nákupy (Together+)</b>: platby zpracovává Google Play. Stav předplatného ověřuje služba <a href="https://www.revenuecat.com">RevenueCat</a> podle anonymního identifikátoru zařízení, aby se Together+ mohlo odemknout i lidem na vašem spojení. Minima nevidí údaje o vaší kartě.</li>
+  <li><b>Nákupy (Minima Pro)</b>: platby zpracovává Google Play. Zda máte Minima Pro, ověřuje služba <a href="https://www.revenuecat.com">RevenueCat</a> podle náhodného identifikátoru zařízení. Minima nevidí údaje o vaší kartě.</li>
 </ul>
 
 <h2>Jak dlouho a jak smazat</h2>
-<p>Údaje v telefonu smažete odinstalováním aplikace nebo vymazáním jejích dat. Obsah papírku můžete průběžně mazat přímo v aplikaci (vymazat, zpět). „Odpojit a smazat“ v aplikaci odstraní, co jste poslali; IP adresy z kontroly pozvánek mažeme po 7 dnech. Pokud chcete smazat celý papírek a vše s ním na serveru, napište nám a pošlete kód papírku. Smažeme ho do 30 dnů. Hlášení o pádech Crashlytics uchovává 90 dnů. Postup krok za krokem: <a href="delete.html">Smazání údajů</a>.</p>
+<p>Údaje v telefonu smažete odinstalováním aplikace nebo vymazáním jejích dat. Minima nemá účty a na serveru o vás nic neuchovává. Hlášení o pádech Crashlytics uchovává 90 dnů. Soubor se zálohou nastavení vzniká jen tehdy, když ho sami exportujete, a je jen u vás. Více: <a href="delete.html">Smazání údajů</a>.</p>
 
 <h2>Děti</h2>
 <p>Minima není určena dětem do 13 let a vědomě od nich nesbírá údaje.</p>
@@ -137,16 +131,13 @@
 <ul>
   <li><b>Weather</b>: your approximate location (rounded coordinates) or a city you type is sent to <a href="https://api.met.no">MET Norway</a> to download the forecast. The place name comes from Android's system Geocoder.</li>
   <li><b>Team scores</b> (only if you add the My team widget): the league and team you pick are sent to ESPN's public feed (site.api.espn.com) to download results and fixtures. Nothing about you is sent.</li>
-  <li><b>Minima Spolu</b> (only if you create a shared paper or accept an invite): the paper stores what you send to it. That means drawings, text, photos and videos, a name or nickname, mood, status, your answer to the daily question, shared dreams, weekly challenge progress, a "together since" date, countdowns, and your step count if you share it. Data is stored with <a href="https://supabase.com">Supabase</a> (EU). Only people who know the paper's secret code can access it, meaning you and the people you invite. To prevent abuse, the IP address is briefly stored when a paper is created.</li>
-  <li><b>Reports</b>: if you report someone or something they shared, the report (who sent it, which person or item it is about, the reason and your optional note) is stored so we can review it.</li>
-  <li><b>Instant notifications</b>: Minima Spolu uses Firebase Cloud Messaging (Google). A technical device token is stored on the server so notifications can reach you.</li>
   <li><b>Crash reports</b>: if the app crashes, an anonymous technical report is sent to Firebase Crashlytics (Google). It contains the phone model, Android version, app version and where in the code the error happened. It never contains your messages, photos or contacts. You can turn this off in Settings → System &amp; about.</li>
   <li><b>Fonts</b>: if you pick a Google Font, it is downloaded once via Google Play services.</li>
-  <li><b>Purchases (Together+)</b>: payments are handled by Google Play. The subscription status is checked by <a href="https://www.revenuecat.com">RevenueCat</a> using an anonymous device identifier, so Together+ can also unlock for the people on your connection. Minima never sees your card details.</li>
+  <li><b>Purchases (Minima Pro)</b>: payments are handled by Google Play. Whether you have Minima Pro is checked by <a href="https://www.revenuecat.com">RevenueCat</a> using a random device identifier. Minima never sees your card details.</li>
 </ul>
 
 <h2>Retention and deletion</h2>
-<p>To remove data from your phone, uninstall Minima or clear its storage. You can delete paper content any time in the app (clear, undo). "Disconnect and delete" in the app removes what you sent; IP addresses from invite checks are deleted after 7 days. To delete a whole paper and everything on the server, email us the paper code. We delete it within 30 days. Crashlytics keeps crash reports for 90 days. Step by step: <a href="delete.html">Delete your data</a>.</p>
+<p>To remove data from your phone, uninstall Minima or clear its storage. Minima has no accounts and keeps nothing about you on a server. Crashlytics keeps crash reports for 90 days. A settings backup file exists only if you export one, and stays with you. More: <a href="delete.html">Delete your data</a>.</p>
 
 <h2>Children</h2>
 <p>Minima is not directed at children under 13 and does not knowingly collect their data.</p>
