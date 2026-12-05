@@ -50,18 +50,19 @@
   <li><b>Počasie</b>: približná poloha (zaokrúhlené súradnice) alebo zadané mesto sa posiela službe <a href="https://api.met.no">MET Norway</a> na stiahnutie predpovede. Na názov miesta sa používa systémová služba Androidu (Geocoder).</li>
   <li><b>Výsledky tímu</b> (len ak pridáte widget Môj tím): liga a tím, ktoré si vyberiete, sa posielajú verejnej službe ESPN (site.api.espn.com) na stiahnutie výsledkov a zápasov. Neposiela sa nič o vás.</li>
   <li><b>Hlásenia o pádoch</b>: ak aplikácia spadne, odošle sa anonymná technická správa do Firebase Crashlytics (Google). Obsahuje model telefónu, verziu Androidu, verziu aplikácie a miesto chyby v kóde. Neobsahuje vaše správy, fotky ani kontakty. Vypnete to v Nastavenia → Systém a informácie.</li>
+  <li><b>Štatistiky používania</b>: anonymné údaje o tom, ktoré kroky úvodného nastavenia ľudia prejdú a či si Minimu nastavia ako plochu, sa posielajú do Firebase Analytics (Google) spolu s náhodným identifikátorom inštalácie. Nepoužíva sa reklamný identifikátor a nič sa nepoužíva na reklamu. Neobsahujú vaše aplikácie, mená, texty ani polohu. Vypnete to v Nastavenia → Systém a informácie (Posielať štatistiky používania).</li>
   <li><b>Fonty</b>: ak si vyberiete font z Google Fonts, stiahne sa raz cez Služby Google Play.</li>
   <li><b>Nákupy (Minima Pro)</b>: platby spracúva Google Play. Či máte Minima Pro, overuje služba <a href="https://www.revenuecat.com">RevenueCat</a> podľa náhodného identifikátora zariadenia. Minima nevidí údaje o vašej karte.</li>
 </ul>
 
 <h2>Ako dlho a ako zmazať</h2>
-<p>Údaje v telefóne zmažete odinštalovaním aplikácie alebo vymazaním jej údajov. Minima nemá účty a na serveri o vás nič neuchováva. Hlásenia o pádoch Crashlytics uchováva 90 dní. Súbor so zálohou nastavení vzniká len vtedy, keď ho sami exportujete, a je len u vás. Viac: <a href="delete.html">Zmazanie údajov</a>.</p>
+<p>Údaje v telefóne zmažete odinštalovaním aplikácie alebo vymazaním jej údajov. Minima nemá účty a na serveri o vás nič neuchováva. Hlásenia o pádoch Crashlytics uchováva 90 dní, štatistiky používania Firebase Analytics 2 mesiace. Súbor so zálohou nastavení vzniká len vtedy, keď ho sami exportujete, a je len u vás. Viac: <a href="delete.html">Zmazanie údajov</a>.</p>
 
 <h2>Deti</h2>
 <p>Minima nie je určená deťom do 13 rokov a vedome od nich nezbiera údaje.</p>
 
 <h2>Vaše práva</h2>
-<p>Podľa GDPR máte právo na prístup k údajom, opravu, výmaz, obmedzenie spracúvania a podanie sťažnosti na Úrade na ochranu osobných údajov SR. Právnym základom je plnenie služby, ktorú ste si zapli, a pri hláseniach o pádoch oprávnený záujem na oprave chýb.</p>
+<p>Podľa GDPR máte právo na prístup k údajom, opravu, výmaz, obmedzenie spracúvania a podanie sťažnosti na Úrade na ochranu osobných údajov SR. Právnym základom je plnenie služby, ktorú ste si zapli, a pri hláseniach o pádoch a štatistikách používania oprávnený záujem na oprave chýb a zlepšovaní aplikácie.</p>
 
 <h2>Kontakt</h2>
 <p>Martin Antas · <a href="mailto:martinantas511@gmail.com">martinantas511@gmail.com</a></p>
@@ -91,18 +92,19 @@
   <li><b>Počasí</b>: přibližná poloha (zaokrouhlené souřadnice) nebo zadané město se posílá službě <a href="https://api.met.no">MET Norway</a> pro stažení předpovědi. Pro název místa se používá systémová služba Androidu (Geocoder).</li>
   <li><b>Výsledky týmu</b> (jen pokud přidáte widget Můj tým): liga a tým, které si vyberete, se posílají veřejné službě ESPN (site.api.espn.com) pro stažení výsledků a zápasů. Neposílá se nic o vás.</li>
   <li><b>Hlášení o pádech</b>: pokud aplikace spadne, odešle se anonymní technická zpráva do Firebase Crashlytics (Google). Obsahuje model telefonu, verzi Androidu, verzi aplikace a místo chyby v kódu. Neobsahuje vaše zprávy, fotky ani kontakty. Vypnete to v Nastavení → Systém a informace.</li>
+  <li><b>Statistiky používání</b>: anonymní údaje o tom, které kroky úvodního nastavení lidé projdou a zda si Minimu nastaví jako plochu, se posílají do Firebase Analytics (Google) spolu s náhodným identifikátorem instalace. Nepoužívá se reklamní identifikátor a nic se nepoužívá k reklamě. Neobsahují vaše aplikace, jména, texty ani polohu. Vypnete to v Nastavení → Systém a informace (Posílat statistiky používání).</li>
   <li><b>Písma</b>: pokud si vyberete písmo z Google Fonts, stáhne se jednou přes Služby Google Play.</li>
   <li><b>Nákupy (Minima Pro)</b>: platby zpracovává Google Play. Zda máte Minima Pro, ověřuje služba <a href="https://www.revenuecat.com">RevenueCat</a> podle náhodného identifikátoru zařízení. Minima nevidí údaje o vaší kartě.</li>
 </ul>
 
 <h2>Jak dlouho a jak smazat</h2>
-<p>Údaje v telefonu smažete odinstalováním aplikace nebo vymazáním jejích dat. Minima nemá účty a na serveru o vás nic neuchovává. Hlášení o pádech Crashlytics uchovává 90 dnů. Soubor se zálohou nastavení vzniká jen tehdy, když ho sami exportujete, a je jen u vás. Více: <a href="delete.html">Smazání údajů</a>.</p>
+<p>Údaje v telefonu smažete odinstalováním aplikace nebo vymazáním jejích dat. Minima nemá účty a na serveru o vás nic neuchovává. Hlášení o pádech Crashlytics uchovává 90 dnů, statistiky používání Firebase Analytics 2 měsíce. Soubor se zálohou nastavení vzniká jen tehdy, když ho sami exportujete, a je jen u vás. Více: <a href="delete.html">Smazání údajů</a>.</p>
 
 <h2>Děti</h2>
 <p>Minima není určena dětem do 13 let a vědomě od nich nesbírá údaje.</p>
 
 <h2>Vaše práva</h2>
-<p>Podle GDPR máte právo na přístup k údajům, opravu, výmaz, omezení zpracování a podání stížnosti u dozorového úřadu (v ČR Úřad pro ochranu osobních údajů). Právním základem je plnění služby, kterou jste si zapnuli, a u hlášení o pádech oprávněný zájem na opravě chyb.</p>
+<p>Podle GDPR máte právo na přístup k údajům, opravu, výmaz, omezení zpracování a podání stížnosti u dozorového úřadu (v ČR Úřad pro ochranu osobních údajů). Právním základem je plnění služby, kterou jste si zapnuli, a u hlášení o pádech a statistik používání oprávněný zájem na opravě chyb a zlepšování aplikace.</p>
 
 <h2>Kontakt</h2>
 <p>Martin Antas · <a href="mailto:martinantas511@gmail.com">martinantas511@gmail.com</a></p>
@@ -132,18 +134,19 @@
   <li><b>Weather</b>: your approximate location (rounded coordinates) or a city you type is sent to <a href="https://api.met.no">MET Norway</a> to download the forecast. The place name comes from Android's system Geocoder.</li>
   <li><b>Team scores</b> (only if you add the My team widget): the league and team you pick are sent to ESPN's public feed (site.api.espn.com) to download results and fixtures. Nothing about you is sent.</li>
   <li><b>Crash reports</b>: if the app crashes, an anonymous technical report is sent to Firebase Crashlytics (Google). It contains the phone model, Android version, app version and where in the code the error happened. It never contains your messages, photos or contacts. You can turn this off in Settings → System &amp; about.</li>
+  <li><b>Usage stats</b>: anonymous data about which first-run steps people reach and whether they make Minima their home screen is sent to Firebase Analytics (Google) with a random install identifier. The advertising ID is never used and nothing is used for ads. It never contains your apps, names, text or location. You can turn this off in Settings → System &amp; about (Send usage stats).</li>
   <li><b>Fonts</b>: if you pick a Google Font, it is downloaded once via Google Play services.</li>
   <li><b>Purchases (Minima Pro)</b>: payments are handled by Google Play. Whether you have Minima Pro is checked by <a href="https://www.revenuecat.com">RevenueCat</a> using a random device identifier. Minima never sees your card details.</li>
 </ul>
 
 <h2>Retention and deletion</h2>
-<p>To remove data from your phone, uninstall Minima or clear its storage. Minima has no accounts and keeps nothing about you on a server. Crashlytics keeps crash reports for 90 days. A settings backup file exists only if you export one, and stays with you. More: <a href="delete.html">Delete your data</a>.</p>
+<p>To remove data from your phone, uninstall Minima or clear its storage. Minima has no accounts and keeps nothing about you on a server. Crashlytics keeps crash reports for 90 days, Firebase Analytics keeps usage stats for 2 months. A settings backup file exists only if you export one, and stays with you. More: <a href="delete.html">Delete your data</a>.</p>
 
 <h2>Children</h2>
 <p>Minima is not directed at children under 13 and does not knowingly collect their data.</p>
 
 <h2>Your rights</h2>
-<p>Under the GDPR you can access, correct and delete your data, restrict processing, and complain to your data protection authority. The legal basis is providing the feature you turned on. For crash reports, it is our legitimate interest in fixing bugs.</p>
+<p>Under the GDPR you can access, correct and delete your data, restrict processing, and complain to your data protection authority. The legal basis is providing the feature you turned on. For crash reports and usage stats, it is our legitimate interest in fixing bugs and improving the app.</p>
 
 <h2>Contact</h2>
 <p>Martin Antas · <a href="mailto:martinantas511@gmail.com">martinantas511@gmail.com</a></p>
